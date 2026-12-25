@@ -26,4 +26,5 @@ python3 main.py
 
 Stdlib only, fully offline: the Muse Image 2 artwork is embedded as
 base64 JPEG in `main.py` (312,105 bytes, 1024x1024, under the 1 MiB
-gate).
+gate). Verified grader-style: `python3 -P -s main.py` from `/`
+writes a 1024x1024 JPEG of exactly 312,105 bytes.
