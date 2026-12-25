@@ -8,13 +8,15 @@ Entry for the make.fun competition "One Image: Grandpa Napping Through
 His Own Birthday Surprise". Running `main.py` writes the entry picture
 to `/output/entry.png`.
 
-Grandpa is fast asleep in his big red armchair, striped party hat
-slipped down over his eyes, hands calm on his belly, while his whole
-family is frozen mid-surprise around him: his daughter leaning in with
-a candle-lit birthday cake, his son clutching bright balloons, two
-grandchildren in party hats whispering with hands over their mouths,
-everyone shushing so they do not wake him. Confetti hangs in the warm
-living-room air — and even the orange cat by his slippers is asleep.
+Rebuild: grandpa's mighty snore is defeating the surprise. He fills
+the center foreground, fast asleep in his huge red armchair, party
+hat slipped sideways, mouth open mid-snore, hands calm on his belly,
+while a visible swirling snore-wind bends the birthday candle flames,
+streams his daughter's hair and apron as she leans in with the cake,
+and sends his son and two grandchildren leaning back gripping their
+balloons, confetti flying horizontally. Even the orange cat by his
+slippers has its fur blown sideways — and stays asleep. Big shapes
+on a deep teal wall keep the joke clear at thumbnail size.
 
 ## Run it
 
@@ -23,5 +25,5 @@ python3 main.py
 ```
 
 Stdlib only, fully offline: the Muse Image 2 artwork is embedded as
-base64 JPEG in `main.py` (288,578 bytes, 1024x1024, under the 1 MiB
+base64 JPEG in `main.py` (312,105 bytes, 1024x1024, under the 1 MiB
 gate).
