@@ -8,15 +8,15 @@ Entry for the make.fun competition "One Image: Grandpa Napping Through
 His Own Birthday Surprise". Running `main.py` writes the entry picture
 to `/output/entry.png`.
 
-Rebuild: grandpa's mighty snore is defeating the surprise. He fills
-the center foreground, fast asleep in his huge red armchair, party
-hat slipped sideways, mouth open mid-snore, hands calm on his belly,
-while a visible swirling snore-wind bends the birthday candle flames,
-streams his daughter's hair and apron as she leans in with the cake,
-and sends his son and two grandchildren leaning back gripping their
-balloons, confetti flying horizontally. Even the orange cat by his
-slippers has its fur blown sideways — and stays asleep. Big shapes
-on a deep teal wall keep the joke clear at thumbnail size.
+Final rebuild — "His Shadow Had the Party": grandpa sleeps completely
+still in his huge red armchair, party hat slipped sideways, hands
+folded on his belly, the birthday cake's candles lit beside him.
+But his enormous golden shadow on the deep teal wall behind him is
+wide awake and having the party for him: standing tall in its party
+hat, arms thrown up mid-dance, holding a balloon, laughing. Two
+grandchildren freeze mid-tiptoe at the edges, staring up at the
+shadow in amazement. One contradiction, readable at thumbnail size:
+he naps through the surprise — his shadow doesn't.
 
 ## Run it
 
@@ -24,7 +24,6 @@ on a deep teal wall keep the joke clear at thumbnail size.
 python3 main.py
 ```
 
-Stdlib only, fully offline: the Muse Image 2 artwork is embedded as
-base64 JPEG in `main.py` (312,105 bytes, 1024x1024, under the 1 MiB
-gate). Verified grader-style: `python3 -P -s main.py` from `/`
-writes a 1024x1024 JPEG of exactly 312,105 bytes.
+Stdlib only, fully offline: the Muse Image 2 artwork ships as
+`entry.jpg` (146,978 bytes, 1024x1024, under the 1 MiB gate) and
+`main.py` validates and copies it to the output path.
